@@ -1,4 +1,4 @@
-## Présentation des interfaces visuel:
+## Présentation des interfaces visuelles :
 Nous avons créé deux popups pour deux cas différents. Dans un premier temps, si le site sur lequel est l'utilisateur n'est pas le bon lien officiel alors il peut être redirigé sur celui-ci s’il le désire.  
 Dans l'autre cas l'utilisateur peut signaler le site et obtenir plus d'information.
 
